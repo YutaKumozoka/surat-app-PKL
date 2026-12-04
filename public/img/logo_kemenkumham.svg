@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="95" height="95">
+  <!-- Outer Gold Ring -->
+  <circle cx="80" cy="80" r="77" fill="#0b2447" stroke="#cfa137" stroke-width="3.5" />
+  <circle cx="80" cy="80" r="71" fill="none" stroke="#e5be5a" stroke-width="1.2" stroke-dasharray="3,2" />
+  <circle cx="80" cy="80" r="54" fill="#0e3160" stroke="#cfa137" stroke-width="2" />
+
+  <!-- Circular Text Outer -->
+  <path id="textCircleTop" d="M 22,80 A 58,58 0 1,1 138,80" fill="none" />
+  <text font-family="'Arial Black', Arial, sans-serif" font-size="8.8" font-weight="900" fill="#f4d160" letter-spacing="1">
+    <textPath href="#textCircleTop" startOffset="50%" text-anchor="middle">
+      KEMENTERIAN HUKUM DAN HAM RI
+    </textPath>
+  </text>
+
+  <path id="textCircleBottom" d="M 138,80 A 58,58 0 0,1 22,80" fill="none" />
+  <text font-family="'Arial Black', Arial, sans-serif" font-size="8.2" font-weight="900" fill="#f4d160" letter-spacing="1.2">
+    <textPath href="#textCircleBottom" startOffset="50%" text-anchor="middle">
+      ★ PEMASYARAKATAN ★
+    </textPath>
+  </text>
+
+  <!-- Golden Stars & Laurel Wreath inside -->
+  <!-- Garuda Body / Wings Silhouette -->
+  <!-- Left Wing -->
+  <path d="M 80,68 C 65,58 45,55 38,70 C 44,78 52,82 60,83 C 50,88 44,95 48,103 C 55,103 64,98 72,92 C 67,98 68,107 73,110 C 76,108 78,102 80,94 Z" fill="#d99b26" stroke="#fae17d" stroke-width="0.8"/>
+  <!-- Right Wing -->
+  <path d="M 80,68 C 95,58 115,55 122,70 C 116,78 108,82 100,83 C 110,88 116,95 112,103 C 105,103 96,98 88,92 C 93,98 92,107 87,110 C 84,108 82,102 80,94 Z" fill="#d99b26" stroke="#fae17d" stroke-width="0.8"/>
+
+  <!-- Garuda Tail -->
+  <path d="M 75,98 L 72,122 L 77,125 L 80,118 L 83,125 L 88,122 L 85,98 Z" fill="#c48a1f" stroke="#fae17d" stroke-width="0.7"/>
+
+  <!-- Garuda Head & Neck -->
+  <path d="M 80,48 C 76,48 74,44 76,38 C 79,35 83,36 86,39 C 90,41 93,42 96,40 C 94,44 91,45 87,46 C 85,50 82,53 80,56 Z" fill="#f5ba31" stroke="#fff" stroke-width="0.5"/>
+  <circle cx="84" cy="40" r="1.3" fill="#111" />
+
+  <!-- Shield (Perisai Pancasila) -->
+  <path d="M 70,62 L 90,62 C 92,75 90,88 80,96 C 70,88 68,75 70,62 Z" fill="#b91c1c" stroke="#f4d160" stroke-width="1.8"/>
+  <!-- Shield center line and white section -->
+  <path d="M 70,62 L 80,62 L 80,96 C 74,91 70,82 70,62 Z" fill="#ffffff" />
+  <!-- Center Star in Shield -->
+  <polygon points="80,72 82,77 87,77 83,80 85,85 80,82 75,85 77,80 73,77 78,77" fill="#facc15" stroke="#713f12" stroke-width="0.5"/>
+
+  <!-- White Ribbon at Bottom (Bhinneka Tunggal Ika) -->
+  <path d="M 64,124 L 96,124 L 99,129 L 94,127 L 80,128 L 66,127 L 61,129 Z" fill="#ffffff" stroke="#cfa137" stroke-width="0.8"/>
+</svg>

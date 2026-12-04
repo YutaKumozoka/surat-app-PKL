@@ -1,0 +1,27 @@
+# Installer & file berukuran besar (>100MB ditolak GitHub)
+Laragon Installer/
+*.exe
+*.zip
+*.rar
+*.7z
+
+# Database backup & dump yang berisi data asli (kecuali skema kosong di folder database/)
+*.sql
+!database/surat_db.sql
+config/*.sql
+
+# Dokumen internal / laporan PKL pribadi
+*.docx
+*.pdf
+
+# Arsip lokal fitur demo (tidak di-push ke GitHub)
+demo_mode_backup.php
+
+# File sistem, log, & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/

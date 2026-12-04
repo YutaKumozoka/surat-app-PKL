@@ -1,0 +1,10 @@
+Options -MultiViews
+RewriteEngine On
+
+# Lewatkan file dan folder yang benar-benar ada
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Semua request lain masuk ke index.php
+RewriteRule ^(.*)$ index.php [QSA,L]
+
