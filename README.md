@@ -130,9 +130,7 @@ Sistem telah dilengkapi data akun pengelola tata usaha Bapas:
 
 | Username | Password | Nama Lengkap | Hak Akses |
 |:---|:---|:---|:---|
-| `usera` | `password123` | Petugas Admin | Administrator |
-| `userb` | `password123` | Petugas B | Operator Bapas |
-| `userc` | `password123` | Petugas C | Operator Bapas |
+| `admin` | `admin123` | Administrator | Administrator |
 
 ---
 
@@ -143,7 +141,7 @@ Aplikasi dirancang responsif dan dapat diakses bersamaan oleh beberapa staf mela
 2. Periksa alamat IPv4 laptop server (misal: `192.168.1.50`).
 3. Buka browser di smartphone atau laptop lain dengan format:
    ```text
-   http://192.168.1.50/surat-app/public
+   http://ip-wifi-yang-sama/surat-app/public
    ```
 
 ---
