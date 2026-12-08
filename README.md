@@ -138,7 +138,7 @@ Sistem telah dilengkapi data akun pengelola tata usaha Bapas:
 
 Aplikasi dirancang responsif dan dapat diakses bersamaan oleh beberapa staf melalui jaringan lokal:
 1. Pastikan seluruh perangkat terhubung pada **jaringan Wi-Fi yang sama**.
-2. Periksa alamat IPv4 laptop server (misal: `192.168.1.50`).
+2. Periksa alamat IPv4 laptop server (misal: `255.255.255.0`).
 3. Buka browser di smartphone atau laptop lain dengan format:
    ```text
    http://ip-wifi-yang-sama/surat-app/public
